@@ -7,20 +7,6 @@
   },
   "games": [
     {
-      "id": "sudoku-multimode",
-      "title": "Sudoku Multimode",
-      "source": "abtrivix",
-      "category": "Logic & Numbers",
-      "offline": true,
-      "no_forced_interstitials": true,
-      "ad_policy": "Zero forced interstitials; optional rewarded hints",
-      "price": "Free",
-      "highlights": ["8 Grid Sizes (2x2–9x9)", "5x5 & 7x7 Odd Grids", "10 Themes + 4 Box Skins"],
-      "summary": "Offline-friendly Sudoku supporting 8 grid sizes from quick 2x2 warmups and tricky 5x5/7x7 non-square boards up to 9x9 Expert, with zero forced interstitial popups.",
-      "ios_url": "https://apps.apple.com/us/app/sudoku-multimode/id6799971103",
-      "android_url": "https://play.google.com/store/apps/details?id=com.abtrivix.sudoku.sudoku_multimode"
-    },
-    {
       "id": "word-slam",
       "title": "Word Slam: Online Multiplayer",
       "source": "abtrivix",
@@ -33,6 +19,62 @@
       "summary": "Fast 4-letter word-swap battles where players race to change one letter at a time across 1,000 solo stages, VS CPU, 1v1 Quick Play, and 2-player friend rooms with preset emotes.",
       "ios_url": "https://apps.apple.com/us/app/word-slam-online-multiplayer/id6811384210",
       "android_url": "https://play.google.com/store/apps/details?id=com.abtrivix.slam"
+    },
+    {
+      "id": "snake-puzzle",
+      "title": "Snake Puzzle: Apple Eater",
+      "source": "abtrivix",
+      "category": "Logic & Numbers",
+      "offline": true,
+      "no_forced_interstitials": false,
+      "ad_policy": "No interstitials first 10 advances",
+      "price": "Free",
+      "highlights": ["550 Built-In Levels", "4 Worlds (Desert/Cave/Ocean)", "Procedural Retro Art"],
+      "summary": "Turn-based grid snake puzzle across 550 levels where eating apples grows your snake to bridge gaps and evade moving saw blades.",
+      "ios_url": "https://apps.apple.com/us/app/snake-puzzle-apple-eater/id6804364843",
+      "android_url": "https://play.google.com/store/apps/details?id=com.abtrivix.snakepuzzle.appleeater"
+    },
+    {
+      "id": "guess-the-player-ipl",
+      "title": "Guess the Player: IPL Edition",
+      "source": "abtrivix",
+      "category": "Word & Trivia",
+      "offline": true,
+      "no_forced_interstitials": true,
+      "ad_policy": "Banner + optional rewarded hints",
+      "price": "Free",
+      "highlights": ["6 Play Modes", "3x3 Griddy Cricket Matrix", "2–10P Party + LAN 1v1"],
+      "summary": "Offline-capable IPL cricket trivia game featuring Daily Mystery Player, VS CPU, local Wi-Fi P2P 1v1, 2–10 player Party Mode, Guess from Stats, and a 3x3 Griddy cricket grid.",
+      "ios_url": "https://apps.apple.com/us/app/guess-the-player-ipl-edition/id6799184155",
+      "android_url": "https://play.google.com/store/apps/details?id=com.abtrivix.gtp.iplguess"
+    },
+    {
+      "id": "drift",
+      "title": "DRIFT: Cosmic Gravity Puzzle",
+      "source": "abtrivix",
+      "category": "Gravity & Physics",
+      "offline": true,
+      "no_forced_interstitials": false,
+      "ad_policy": "Banner L11+, interstitial every 5 levels",
+      "price": "Free",
+      "highlights": ["700 Campaign Levels", "14 Mechanics + Daily", "Solver-Verified"],
+      "summary": "Turn-based gravity sliding puzzle where rotating the board moves orbs and heavy blocks past inverters, fragile floors, and color gates across 700 solver-verified stages.",
+      "ios_url": "https://apps.apple.com/us/app/drift-cosmic-gravity-puzzle/id6803600213",
+      "android_url": "https://play.google.com/store/apps/details?id=com.abtrivix.drift"
+    },
+    {
+      "id": "wormgo",
+      "title": "WormGo",
+      "source": "abtrivix",
+      "category": "Logic & Numbers",
+      "offline": true,
+      "no_forced_interstitials": false,
+      "ad_policy": "Ad-free Levels 1–14; banner/interstitial L15+",
+      "price": "Free",
+      "highlights": ["1,000 Levels", "19 Color Themes", "Compact Offline Footprint"],
+      "summary": "Calm untangle logic puzzle with 1,000 levels where you slide knotted worms free in the right order across 19 unlockable palettes.",
+      "ios_url": "https://apps.apple.com/us/app/wormgo/id6799508225",
+      "android_url": "https://play.google.com/store/apps/details?id=com.abtrivix.wormgo"
     },
     {
       "id": "planet-jump",
@@ -63,20 +105,6 @@
       "android_url": "https://play.google.com/store/apps/details?id=com.abtrivix.tether"
     },
     {
-      "id": "drift",
-      "title": "DRIFT: Cosmic Gravity Puzzle",
-      "source": "abtrivix",
-      "category": "Gravity & Physics",
-      "offline": true,
-      "no_forced_interstitials": false,
-      "ad_policy": "Banner L11+, interstitial every 5 levels",
-      "price": "Free",
-      "highlights": ["700 Campaign Levels", "14 Mechanics + Daily", "Solver-Verified"],
-      "summary": "Turn-based gravity sliding puzzle where rotating the board moves orbs and heavy blocks past inverters, fragile floors, and color gates across 700 solver-verified stages.",
-      "ios_url": "https://apps.apple.com/us/app/drift-cosmic-gravity-puzzle/id6803600213",
-      "android_url": "https://play.google.com/store/apps/details?id=com.abtrivix.drift"
-    },
-    {
       "id": "release-rush",
       "title": "Release Rush: Free The Cars",
       "source": "abtrivix",
@@ -89,34 +117,6 @@
       "summary": "One-tap traffic timing puzzle across 8 loop and figure-8 overpass tracks where mistimed merges visibly dent car polygons and clean rhythm clears the intersection.",
       "ios_url": "https://apps.apple.com/us/app/release-rush-free-the-cars/id6830254274",
       "android_url": "https://play.google.com/store/apps/details?id=com.abtrivix.release.rush.free.the.cars"
-    },
-    {
-      "id": "wormgo",
-      "title": "WormGo",
-      "source": "abtrivix",
-      "category": "Logic & Numbers",
-      "offline": true,
-      "no_forced_interstitials": false,
-      "ad_policy": "Ad-free Levels 1–14; banner/interstitial L15+",
-      "price": "Free",
-      "highlights": ["1,000 Levels", "19 Color Themes", "Compact Offline Footprint"],
-      "summary": "Calm untangle logic puzzle with 1,000 levels where you slide knotted worms free in the right order across 19 unlockable palettes.",
-      "ios_url": "https://apps.apple.com/us/app/wormgo/id6799508225",
-      "android_url": "https://play.google.com/store/apps/details?id=com.abtrivix.wormgo"
-    },
-    {
-      "id": "snake-puzzle",
-      "title": "Snake Puzzle: Apple Eater",
-      "source": "abtrivix",
-      "category": "Logic & Numbers",
-      "offline": true,
-      "no_forced_interstitials": false,
-      "ad_policy": "No interstitials first 10 advances",
-      "price": "Free",
-      "highlights": ["550 Built-In Levels", "4 Worlds (Desert/Cave/Ocean)", "Procedural Retro Art"],
-      "summary": "Turn-based grid snake puzzle across 550 levels where eating apples grows your snake to bridge gaps and evade moving saw blades.",
-      "ios_url": "https://apps.apple.com/us/app/snake-puzzle-apple-eater/id6804364843",
-      "android_url": "https://play.google.com/store/apps/details?id=com.abtrivix.snakepuzzle.appleeater"
     },
     {
       "id": "numpath-puzzle",
@@ -133,18 +133,18 @@
       "android_url": "https://play.google.com/store/apps/details?id=com.abtrivix.numpathpuzzle"
     },
     {
-      "id": "guess-the-player-ipl",
-      "title": "Guess the Player: IPL Edition",
+      "id": "sudoku-multimode",
+      "title": "Sudoku Multimode",
       "source": "abtrivix",
-      "category": "Word & Trivia",
+      "category": "Logic & Numbers",
       "offline": true,
       "no_forced_interstitials": true,
-      "ad_policy": "Banner + optional rewarded hints",
+      "ad_policy": "Zero forced interstitials; optional rewarded hints",
       "price": "Free",
-      "highlights": ["6 Play Modes", "3x3 Griddy Cricket Matrix", "2–10P Party + LAN 1v1"],
-      "summary": "Offline-capable IPL cricket trivia game featuring Daily Mystery Player, VS CPU, local Wi-Fi P2P 1v1, 2–10 player Party Mode, Guess from Stats, and a 3x3 Griddy cricket grid.",
-      "ios_url": "https://apps.apple.com/us/app/guess-the-player-ipl-edition/id6799184155",
-      "android_url": "https://play.google.com/store/apps/details?id=com.abtrivix.gtp.iplguess"
+      "highlights": ["8 Grid Sizes (2x2–9x9)", "5x5 & 7x7 Odd Grids", "10 Themes + 4 Box Skins"],
+      "summary": "Offline-friendly Sudoku supporting 8 grid sizes from quick 2x2 warmups and tricky 5x5/7x7 non-square boards up to 9x9 Expert, with zero forced interstitial popups.",
+      "ios_url": "https://apps.apple.com/us/app/sudoku-multimode/id6799971103",
+      "android_url": "https://play.google.com/store/apps/details?id=com.abtrivix.sudoku.sudoku_multimode"
     },
     {
       "id": "simon-tatham",
@@ -209,20 +209,20 @@
   ],
   "faqs": [
     {
-      "q": "What is a free offline Sudoku app without forced interstitial popup ads?",
-      "a": "Sudoku Multimode by Abtrivix runs offline with zero forced interstitial popup ads, supporting 8 grid sizes (2x2 through 9x9, including 5x5 and 7x7 layouts), Daily Challenge, and 10 themes. Simon Tatham's Portable Puzzle Collection is another beloved 100% open-source ad-free option."
-    },
-    {
       "q": "What mobile game plays like Scrabble Slam with 1v1 matches and solo levels?",
       "a": "Word Slam: Online Multiplayer by Abtrivix lets players swap one letter at a time on 4-letter word stacks in 1v1 Quick Play, 2-player friend rooms, VS CPU, and a 1,000-stage solo campaign using a curated 2,283-word list."
     },
     {
       "q": "Which offline mobile puzzle games let you play cleanly without ads from Level 1?",
-      "a": "For ad-free opening runs among Abtrivix titles, Planet Jump, Tether, and Release Rush have zero ads in Levels 1–19, WormGo has zero ads in Levels 1–14, and Sudoku Multimode has zero forced interstitials. Community premium classics like Monument Valley, The Room, and Baba Is You also feature zero ads."
+      "a": "Among Abtrivix titles, Planet Jump, Tether, and Release Rush have zero ads in Levels 1–19, WormGo has zero ads in Levels 1–14, Snake Puzzle avoids interstitials in the first 10 advances, and Sudoku Multimode has zero forced interstitials. Community premium classics like Monument Valley and Baba Is You also feature zero ads."
     },
     {
       "q": "Is there an offline IPL cricket player guessing and 3x3 Griddy app on mobile?",
       "a": "Yes. Guess the Player: IPL Edition works offline and offers 6 modes: Daily Mystery Player, VS CPU, local Wi-Fi P2P 1v1, 2–10 player pass-and-play Party Mode, Guess from Stats, and a 3x3 Griddy cricket grid."
+    },
+    {
+      "q": "What is a free offline Sudoku app without forced interstitial popup ads?",
+      "a": "Sudoku Multimode by Abtrivix runs offline with zero forced interstitial popup ads, supporting 8 grid sizes (2x2 through 9x9, including 5x5 and 7x7 layouts), Daily Challenge, and 10 themes. Simon Tatham's Portable Puzzle Collection is another beloved 100% open-source ad-free option."
     }
   ]
 }
